@@ -1,0 +1,10 @@
+Column,Issue Found,Records Affected,Action Taken
+Patient Name,Whitespace & inconsistent casing,1000,Auto-fixed
+Medication,ALL CAPS casing,1000,Auto-fixed
+Visit Date,5 different date formats,1000,Auto-fixed
+Age,Word values + missing,335,Auto-fixed
+Email,Placeholder emails,1000,Marked as missing
+Phone Number,Blank/placeholder numbers,379,Marked as missing
+Condition,Missing values,206,Flagged for review
+Cholesterol,Missing values,231,Flagged for review
+Blood Pressure,Missing values,166,Flagged for review
